@@ -1,0 +1,151 @@
+/* 基本設定 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN W3", Meiryo, sans-serif;
+    background: linear-gradient(135deg, #ffd6e8 0%, #ffe4ec 50%, #fff0f5 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ヘッダー */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #c94a7a;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #b76d7a;
+    font-size: 0.9rem;
+}
+
+/* 入力セクション */
+.input-section {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(201, 74, 122, 0.15);
+    margin-bottom: 25px;
+    border: 2px solid rgba(255, 182, 193, 0.5);
+}
+
+.input-section label {
+    display: block;
+    font-weight: bold;
+    color: #c94a7a;
+    margin-bottom: 8px;
+}
+
+.input-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#memo-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    font-size: 1rem;
+    border: 2px solid #ffc0cb;
+    border-radius: 12px;
+    font-family: inherit;
+    resize: vertical;
+    background: #fffafa;
+}
+
+#memo-input:focus {
+    outline: none;
+    border-color: #ff9ebb;
+    box-shadow: 0 0 0 3px rgba(255, 158, 187, 0.3);
+}
+
+#add-btn {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #ff9ebb 0%, #ff85a8 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 105, 135, 0.4);
+    transition: all 0.2s ease;
+}
+
+#add-btn:hover {
+    background: linear-gradient(135deg, #ff85a8 0%, #ff6b94 100%);
+    transform: translateY(-1px);
+}
+
+/* メモ一覧 */
+.memos-section h2 {
+    color: #c94a7a;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+#memo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.memo-item {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(201, 74, 122, 0.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    border: 2px solid rgba(255, 182, 193, 0.4);
+}
+
+.memo-text {
+    flex: 1;
+    color: #5a4a52;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #ffb3c6 0%, #ff9ebb 100%);
+    color: #8b3a5c;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #ff9ebb 0%, #ff85a8 100%);
+}
+
+#empty-message {
+    color: #b76d7a;
+    font-style: italic;
+    text-align: center;
+    padding: 30px;
+}
+
+#empty-message.hidden {
+    display: none;
+}

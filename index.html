@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルメモ帳</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 シンプルメモ帳</h1>
+            <p class="subtitle">メモを追加・削除できます。ブラウザを閉じても保存されます。</p>
+        </header>
+
+        <section class="input-section">
+            <label for="memo-input">新しいメモを追加：</label>
+            <div class="input-row">
+                <textarea id="memo-input" placeholder="ここにメモを入力してください..." rows="3"></textarea>
+                <button id="add-btn" type="button">追加</button>
+            </div>
+        </section>
+
+        <section class="memos-section">
+            <h2>メモ一覧</h2>
+            <ul id="memo-list">
+                <!-- メモはここに表示されます -->
+            </ul>
+            <p id="empty-message">まだメモがありません。上のフォームから追加してください。</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
